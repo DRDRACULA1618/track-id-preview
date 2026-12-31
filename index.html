@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track ID — aperçu</title>
+<style>
+:root{--ink:#132238;--muted:#708096;--line:#e5ebf2;--paper:#fff;--bg:#f4f7fb;--nav:#101b2b;--blue:#315fe8;--blue2:#eaf0ff;--mint:#e5f7f0;--mint-ink:#21855f;--amber:#fff3d9;--amber-ink:#996815;--shadow:0 16px 44px rgba(29,48,75,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.prototype{background:#fff4da;color:#75561b;border-bottom:1px solid #f0deb1;padding:9px 20px;text-align:center;font-size:12px;font-weight:650}.shell{display:grid;grid-template-columns:238px minmax(0,1fr);min-height:calc(100vh - 38px)}aside.sidebar{background:var(--nav);color:#d9e3ef;padding:24px 16px;display:flex;flex-direction:column;gap:30px}.brand{display:flex;align-items:center;gap:11px;color:white;text-decoration:none;font-size:19px;font-weight:760;letter-spacing:-.04em;padding:0 10px}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,#80a1ff,#5266ed);color:#fff;font-size:17px}.brand span:last-child{font-size:11px;color:#92a1b5;font-weight:600;letter-spacing:.02em;margin-left:-5px;margin-top:7px}.nav-label{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#78889c;padding:0 11px;margin-bottom:-21px}.nav{display:grid;gap:5px}.nav button{border:0;color:#aebbd0;background:transparent;text-align:left;border-radius:10px;padding:11px 12px;display:flex;align-items:center;gap:11px;font-size:13px;font-weight:620}.nav button:hover,.nav button.active{background:#21334b;color:white}.nav button.active{box-shadow:inset 3px 0 #91a9ff}.nav-icon{width:19px;text-align:center;color:#93a8c5}.side-foot{margin-top:auto;border-top:1px solid #28384d;padding:17px 7px 0;color:#8999ac;font-size:11px}.side-foot strong{display:block;color:#d4deea;font-size:12px;margin-bottom:3px}.main{padding:28px clamp(20px,4vw,58px) 56px;max-width:1450px;width:100%;margin:auto}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:32px}.crumb{font-size:12px;color:var(--muted)}.profile{display:flex;align-items:center;gap:9px;font-size:12px;color:#56677e}.avatar{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:#e8edff;color:#3c54c6;font-size:11px;font-weight:760}.eyebrow{font-size:11px;color:#687995;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 7px}h1{font-size:clamp(25px,3vw,34px);letter-spacing:-.045em;line-height:1.15;margin:0;color:#172940}h2{font-size:20px;letter-spacing:-.025em;margin:0 0 5px}h3{font-size:14px;margin:0;color:#21334b}.sub{color:var(--muted);margin:8px 0 0;font-size:14px}.page{display:none}.page.active{display:block}.welcome{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:25px}.btn{border:1px solid var(--line);background:#fff;color:#30435c;border-radius:10px;padding:10px 14px;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.15s}.btn:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(42,63,91,.09)}.btn.primary{background:var(--blue);border-color:var(--blue);color:white}.btn.soft{color:#3155c8;background:var(--blue2);border-color:#d8e2ff}.btn.tiny{padding:7px 10px;font-size:11px}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:18px}.stat,.panel,.action-card{background:var(--paper);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.stat{padding:17px 18px}.stat-label{font-size:11px;color:var(--muted);font-weight:650}.stat-number{font-size:24px;font-weight:750;letter-spacing:-.045em;margin:5px 0 2px}.stat-note{font-size:10px;color:#9aa6b6}.panel{padding:20px 21px}.panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:16px}.panel p{color:var(--muted);font-size:12px;margin:4px 0}.actions{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:17px}.action-card{padding:18px;display:flex;gap:14px;align-items:flex-start}.action-symbol{flex:0 0 39px;height:39px;border-radius:12px;display:grid;place-items:center;background:var(--blue2);font-size:17px}.action-card:nth-child(2) .action-symbol{background:var(--mint)}.action-card p{font-size:12px;color:var(--muted);margin:4px 0 12px}.action-card .btn{padding:8px 11px}.empty{border:1px dashed #d6deea;background:#f9fbfe;border-radius:12px;padding:22px;text-align:center}.empty .empty-icon{margin:auto auto 8px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#edf2ff;font-size:18px}.empty strong{display:block;font-size:13px}.empty span{display:block;color:var(--muted);font-size:11px;margin-top:4px}.layout-two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);gap:17px;align-items:start}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:grid;gap:5px}.field.full{grid-column:1/-1}.field label,.field-label{font-size:11px;color:#465a73;font-weight:680}.field small{font-size:10px;color:#97a3b3;font-weight:500}.field input,.field select,.field textarea{width:100%;border:1px solid #dce4ee;border-radius:9px;padding:10px 11px;background:#fff;color:var(--ink);outline:0;font-size:12px;min-width:0}.field input:focus,.field select:focus,.field textarea:focus{border-color:#809aff;box-shadow:0 0 0 3px rgba(49,95,232,.1)}.field textarea{min-height:76px;resize:vertical}.form-section{padding:18px 0;border-top:1px solid var(--line);margin-top:17px}.form-section:first-child{padding-top:0;border-top:0;margin-top:0}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section-title h3{font-size:13px}.track-card{border:1px solid #e4eaf2;background:#fbfcfe;border-radius:12px;padding:14px;margin-bottom:10px}.track-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px}.track-head strong{font-size:11px}.track-remove{border:0;background:none;color:#9a6470;font-size:11px}.track-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.track-grid .field.full{grid-column:1/-1}.note{border-radius:10px;background:#f3f6fb;color:#64758b;font-size:11px;padding:11px 12px;margin:14px 0}.note.warn{background:var(--amber);color:var(--amber-ink)}.note.ok{background:var(--mint);color:var(--mint-ink)}.email-box{min-height:255px!important;font-family:ui-monospace,SFMono-Regular,Menlo,monospace!important;font-size:11px!important;line-height:1.5}.pill{display:inline-flex;align-items:center;border-radius:99px;padding:4px 8px;background:var(--mint);color:var(--mint-ink);font-size:10px;font-weight:750}.linkbox{background:#f7f9fc;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:11px ui-monospace,monospace;overflow-wrap:anywhere;color:#405676}.template-card{display:grid;gap:10px;border:1px solid var(--line);border-radius:12px;padding:15px;margin-top:12px}.template-card p{font-size:11px;color:var(--muted);margin:0}.template-preview{background:#f7f9fc;border-radius:8px;padding:11px;white-space:pre-wrap;font:10px/1.5 ui-monospace,monospace;color:#475b73;max-height:190px;overflow:auto}.table{width:100%;border-collapse:collapse}.table th{text-align:left;color:#8592a3;font-size:10px;text-transform:uppercase;letter-spacing:.08em;border-bottom:1px solid var(--line);padding:9px}.table td{padding:12px 9px;border-bottom:1px solid #eef1f5;font-size:11px;color:#455870}.public-shell{min-height:calc(100vh - 38px);background:linear-gradient(135deg,#f5f8ff,#f5fbf8);padding:34px 18px 60px}.public-wrap{max-width:760px;margin:0 auto}.public-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.public-brand{display:flex;gap:10px;align-items:center;font-size:18px;font-weight:780;letter-spacing:-.04em}.public-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 22px 60px rgba(31,51,78,.09);padding:clamp(20px,4vw,36px)}.public-card h1{font-size:29px}.public-card .sub{margin-bottom:25px}.step-label{font-size:10px;color:#4166d4;font-weight:760;letter-spacing:.09em;text-transform:uppercase}.public-footer{font-size:10px;color:#92a0b0;text-align:center;margin-top:15px}.hidden{display:none!important}.status{font-size:11px;color:#25845f;margin-top:8px;min-height:16px}@media(max-width:930px){.shell{grid-template-columns:76px minmax(0,1fr)}aside.sidebar{padding:19px 10px;align-items:center}.brand{padding:0}.brand-text,.nav-label,.nav button .nav-text,.side-foot{display:none}.nav{width:100%}.nav button{justify-content:center;padding:11px 7px}.nav-icon{width:auto;font-size:15px}.layout-two{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}}@media(max-width:620px){.shell{display:block}.sidebar{position:sticky;top:0;z-index:5;height:58px;flex-direction:row!important;padding:9px 12px!important;gap:10px!important;justify-content:space-between}.brand{gap:7px}.brand-text{display:block!important;font-size:15px}.brand span:last-child{display:none}.nav{display:flex;width:auto;gap:2px}.nav button{font-size:0;padding:9px}.nav-icon{font-size:14px}.main{padding:19px 14px 38px}.topbar{margin-bottom:23px}.welcome{align-items:flex-start;flex-direction:column}.stats{gap:8px}.stat{padding:12px}.stat-number{font-size:19px}.stat-label{font-size:9px}.stat-note{font-size:9px}.actions{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.track-grid{grid-template-columns:1fr}.track-grid .field.full{grid-column:auto}.public-head{margin-bottom:20px}.public-card h1{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="prototype">Aperçu de travail — aucune mise en ligne ni soumission réelle n’est encore envoyée.</div>
+<div id="adminView" class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="?view=admin"><span class="brand-mark">T</span><span class="brand-text">Track ID</span><span class="brand-text">ADMIN</span></a>
+    <div class="nav-label">Espace de travail</div>
+    <nav class="nav">
+      <button class="active" data-page="overview"><span class="nav-icon">▦</span><span class="nav-text">Vue d’ensemble</span></button>
+      <button data-page="release"><span class="nav-icon">＋</span><span class="nav-text">Nouvelle mise en ligne</span></button>
+      <button data-page="templates"><span class="nav-icon">✉</span><span class="nav-text">Modèles Auto R2</span></button>
+      <button data-page="links"><span class="nav-icon">↗</span><span class="nav-text">Liens publics</span></button>
+    </nav>
+    <div class="side-foot"><strong>Espace admin — démo</strong>Les données de cette maquette restent dans ce navigateur.</div>
+  </aside>
+  <main class="main">
+    <div class="topbar"><div class="crumb">Track ID <span style="color:#b3bdca">/</span> Administration</div><div class="profile"><span class="avatar">GD</span><span>Admin · aperçu</span></div></div>
+    <section class="page active" id="page-overview">
+      <div class="welcome"><div><p class="eyebrow">Espace de travail</p><h1>Bienvenue</h1><p class="sub">Prépare une release, génère son mail Auto R2 et partage le formulaire public.</p></div><button class="btn primary" data-go="release">＋ Créer une sortie</button></div>
+      <div class="grid stats">
+        <div class="stat"><div class="stat-label">Brouillons</div><div class="stat-number" id="draftCount">0</div><div class="stat-note">sur cet appareil</div></div>
+        <div class="stat"><div class="stat-label">Prêts pour Auto R2</div><div class="stat-number" id="readyCount">0</div><div class="stat-note">mails générés ici</div></div>
+        <div class="stat"><div class="stat-label">Types à confirmer</div><div class="stat-number">1</div><div class="stat-note">Free · règles à préciser</div></div>
+      </div>
+      <div class="grid actions">
+        <div class="action-card"><div class="action-symbol">✦</div><div><h3>Préparer une mise en ligne</h3><p>Rassemble les infos de release et les crédits de chaque piste.</p><button class="btn soft" data-go="release">Ouvrir le formulaire →</button></div></div>
+        <div class="action-card"><div class="action-symbol">↗</div><div><h3>Partager le formulaire</h3><p>Copie l’adresse publique à envoyer à l’artiste ou à l’équipe.</p><button class="btn soft" data-go="links">Voir le lien public →</button></div></div>
+      </div>
+      <div class="panel"><div class="panel-head"><div><h2>Dernières mises en ligne</h2><p>Les brouillons enregistrés sur cet appareil apparaîtront ici.</p></div><span class="pill">Aperçu local</span></div><div id="draftTable"></div></div>
+      <div class="note warn">Démo uniquement : le formulaire public n’envoie pas encore les réponses à cet espace admin. Aucun compte ni serveur n’est connecté.</div>
+    </section>
+    <section class="page" id="page-release">
+      <div class="welcome"><div><p class="eyebrow">Nouvelle mise en ligne</p><h1>Préparer une release</h1><p class="sub">Les champs ci-dessous forment une première maquette; leur caractère obligatoire reste à valider.</p></div><span class="pill">Brouillon</span></div>
+      <div class="layout-two">
+        <form class="panel" id="releaseForm">
+          <div class="form-section"><div class="section-title"><h3>Informations de la release</h3><span class="pill">Étape 1</span></div>
+            <div class="form-grid">
+              <div class="field"><label for="rType">Type de sortie</label><select id="rType"><option>Single</option><option>Album / EP</option><option>Free — à préciser</option></select></div>
+              <div class="field"><label for="rDate">Date de sortie</label><input id="rDate" type="date"></div>
+              <div class="field"><label for="rTitle">Titre de la release</label><input id="rTitle" placeholder="Titre de la sortie"></div>
+              <div class="field"><label for="rArtist">Artiste principal</label><input id="rArtist" placeholder="Nom exact de l’artiste"></div>
+              <div class="field"><label for="rVersion">Version <small>(facultatif)</small></label><input id="rVersion" placeholder="Deluxe, Remix…"></div>
+              <div class="field"><label for="rUpc">UPC / EAN <small>(si fourni)</small></label><input id="rUpc" placeholder="Code UPC/EAN"></div>
+              <div class="field"><label for="rTerritory">Territoire</label><input id="rTerritory" value="Monde"></div>
+              <div class="field"><label for="rLabel">Label</label><input id="rLabel" placeholder="Nom du label"></div>
+              <div class="field"><label for="rGenre">Genre <small>(facultatif)</small></label><input id="rGenre" placeholder="Hip Hop"></div>
+              <div class="field"><label for="rCover">Lien pochette / assets <small>(facultatif)</small></label><input id="rCover" type="url" placeholder="https://…"></div>
+            </div>
+          </div>
+          <div class="form-section"><div class="section-title"><h3>Pistes et crédits</h3><button type="button" class="btn tiny" id="addTrack">＋ Ajouter une piste</button></div><div id="tracks"></div></div>
+          <div class="note" id="typeNote">Les champs du prototype sont à confirmer. Le type « Free » reste en attente de définition.</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn primary" id="makeEmail">Générer le mail Auto R2</button><button type="button" class="btn" id="saveDraft">Enregistrer le brouillon</button></div>
+          <div class="status" id="saveStatus"></div>
+        </form>
+        <div class="panel"><div class="panel-head"><div><h2>Mail pour Auto R2</h2><p>À copier dans Auto R2 après vérification des valeurs.</p></div><span class="pill">Modèle compatible</span></div><textarea class="field email-box" id="emailOutput" placeholder="Le mail apparaîtra ici après génération." aria-label="Mail généré pour Auto R2"></textarea><div style="display:flex;gap:8px;margin-top:9px;flex-wrap:wrap"><button class="btn soft" id="copyEmail">Copier le mail</button><button class="btn" data-go="templates">Voir les modèles</button></div><div class="note">Le générateur reprend les libellés reconnus par Auto R2. Vérifie le mail et les champs manquants avant de le coller dans l’extension.</div></div>
+      </div>
+    </section>
+    <section class="page" id="page-templates">
+      <div class="welcome"><div><p class="eyebrow">Bibliothèque</p><h1>Modèles de mail Auto R2</h1><p class="sub">Copie un modèle, complète les champs et vérifie les crédits avant saisie.</p></div></div>
+      <div class="panel"><h2>Single</h2><p>Modèle court pour une seule piste.</p><div class="template-card"><div class="template-preview" id="singleTemplate"></div><button class="btn soft copy-template" data-template="singleTemplate">Copier le modèle Single</button></div></div>
+      <div class="panel" style="margin-top:14px"><h2>Album / EP</h2><p>Informations communes, puis une section par piste.</p><div class="template-card"><div class="template-preview" id="albumTemplate"></div><button class="btn soft copy-template" data-template="albumTemplate">Copier le modèle Album / EP</button></div></div>
+      <div class="note warn">« Free » est listé dans la maquette, mais son modèle Auto R2 n’est pas défini tant que ses règles ne sont pas précisées.</div>
+    </section>
+    <section class="page" id="page-links">
+      <div class="welcome"><div><p class="eyebrow">Partage</p><h1>Liens publics</h1><p class="sub">Adresse de démonstration du formulaire qui pourra être partagée.</p></div></div>
+      <div class="panel"><div class="panel-head"><div><h2>Formulaire public Track ID</h2><p>Une adresse stable à envoyer à l’artiste ou à l’équipe.</p></div><span class="pill">Aperçu</span></div><div class="linkbox" id="publicLink"></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:11px"><button class="btn primary" id="copyPublic">Copier le lien</button><button class="btn" id="openPublic">Ouvrir le formulaire</button></div><div class="note warn">Ce lien ouvre la maquette publique. Les réponses ne sont pas encore reliées au tableau admin.</div></div>
+      <div class="panel" style="margin-top:14px"><h2>Page admin</h2><p>Accès de démonstration pour examiner le tableau de bord et les outils de préparation.</p><div class="linkbox" id="adminLink" style="margin-top:10px"></div><div class="note warn">Cette maquette n’a pas encore de connexion ni de contrôle d’accès. Ne saisis pas de vraies données de sortie ici.</div></div>
+    </section>
+  </main>
+</div>
+<div id="publicView" class="public-shell hidden">
+  <div class="public-wrap">
+    <div class="public-head"><div class="public-brand"><span class="brand-mark">T</span>Track ID</div><button class="btn tiny" id="adminPreview">Aperçu admin</button></div>
+    <div class="public-card"><p class="step-label">Formulaire de mise en ligne · aperçu</p><h1>Préparons ta sortie</h1><p class="sub">Renseigne les informations principales. Les détails inutiles au type choisi pourront rester masqués dans la version finale.</p>
+      <form id="publicForm">
+        <div class="form-grid">
+          <div class="field"><label for="pType">Type de sortie</label><select id="pType"><option>Single</option><option>Album / EP</option><option>Free — à préciser</option></select></div>
+          <div class="field"><label for="pDate">Date de sortie</label><input id="pDate" type="date"></div>
+          <div class="field"><label for="pTitle">Titre de la release</label><input id="pTitle" required placeholder="Nom exact de la sortie"></div>
+          <div class="field"><label for="pArtist">Artiste principal</label><input id="pArtist" required placeholder="Nom exact de l’artiste"></div>
+          <div class="field full"><label for="pLink">Lien vers la pochette ou les assets <small>(si disponible)</small></label><input id="pLink" type="url" placeholder="https://…"></div>
+          <div class="field full"><label for="pNotes">Précision utile <small>(facultatif)</small></label><textarea id="pNotes" placeholder="Ajoute une précision si un champ demande un contexte."></textarea></div>
+        </div>
+        <div class="note warn">Prototype visuel : cliquer sur Envoyer affichera une confirmation de démonstration. Aucune réponse n’est transmise ni sauvegardée.</div>
+        <button class="btn primary" type="submit">Envoyer les informations</button><div class="status" id="publicStatus" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="public-footer">Track ID · formulaire public de démonstration</div>
+  </div>
+</div>
+<template id="trackTemplate">
+  <div class="track-card">
+    <div class="track-head"><strong class="track-number">Piste</strong><button type="button" class="track-remove">Retirer</button></div>
+    <div class="track-grid">
+      <div class="field"><label>Titre de la piste</label><input class="track-title" placeholder="Titre exact"></div>
+      <div class="field"><label>Durée</label><input class="track-duration" placeholder="3:12"></div>
+      <div class="field"><label>ISRC <small>(facultatif)</small></label><input class="track-isrc" placeholder="À générer si vide"></div>
+      <div class="field"><label>Featuring(s)</label><input class="track-feats" placeholder="Séparés par des virgules"></div>
+      <div class="field"><label>Auteurs / compositeurs</label><input class="track-writers" placeholder="Noms séparés par des virgules"></div>
+      <div class="field"><label>Producteurs</label><input class="track-producers" placeholder="Noms séparés par des virgules"></div>
+      <div class="field"><label>Mix / Master</label><input class="track-mix" placeholder="Noms séparés par des virgules"></div>
+      <div class="field"><label>Lien audio <small>(facultatif)</small></label><input class="track-audio" type="url" placeholder="https://…"></div>
+    </div>
+  </div>
+</template>
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const params=new URLSearchParams(location.search), publicMode=params.get("view")==="public";
+$("#adminView").classList.toggle("hidden",publicMode);$("#publicView").classList.toggle("hidden",!publicMode);
+function publicUrl(){const u=new URL(location.href);u.searchParams.set("view","public");u.hash="";return u.toString()}
+function adminUrl(){const u=new URL(location.href);u.searchParams.set("view","admin");u.hash="";return u.toString()}
+$("#publicLink").textContent=publicUrl();$("#adminLink").textContent=adminUrl();
+function copyText(t,el){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>{const old=el.textContent;el.textContent="Copié";setTimeout(()=>el.textContent=old,1300)}).catch(()=>window.prompt("Copie le texte :",t))}else window.prompt("Copie le texte :",t)}
+$$("[data-page]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+$$("[data-go]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.go)));
+function showPage(name){$$("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===name));$$(".page").forEach(p=>p.classList.toggle("active",p.id==="page-"+name));if(name==="links"){$("#publicLink").textContent=publicUrl();$("#adminLink").textContent=adminUrl()}if(name==="overview")renderDrafts()}
+function addTrack(){const node=$("#trackTemplate").content.cloneNode(true),box=node.querySelector(".track-card");$("#tracks").appendChild(node);box.querySelector(".track-remove").addEventListener("click",()=>{box.remove();numberTracks()});numberTracks()}
+function numberTracks(){$$(".track-card").forEach((c,i)=>c.querySelector(".track-number").textContent="Piste "+String(i+1).padStart(2,"0"));$("#typeNote").textContent=$("#rType").value.indexOf("Album")>=0?"Album / EP : une section PISTE par morceau sera incluse dans le modèle Auto R2.":"Les champs du prototype sont à confirmer. Le type « Free » reste en attente de définition."}
+$("#addTrack").addEventListener("click",addTrack);addTrack();
+function val(id){return $(id).value.trim()}
+function dateFr(v){if(!v)return "";const a=v.split("-");return a.length===3?a[2]+"/"+a[1]+"/"+a[0]:v}
+function field(label,v){return label+" : "+(v||"")}
+function getTracks(){return $$(".track-card").map(c=>({title:c.querySelector(".track-title").value.trim(),duration:c.querySelector(".track-duration").value.trim(),isrc:c.querySelector(".track-isrc").value.trim(),feats:c.querySelector(".track-feats").value.trim(),writers:c.querySelector(".track-writers").value.trim(),producers:c.querySelector(".track-producers").value.trim(),mix:c.querySelector(".track-mix").value.trim(),audio:c.querySelector(".track-audio").value.trim()}))}
+function generateMail(){const type=val("#rType");if(type.indexOf("Free")>=0){$("#emailOutput").value="Le type « Free » doit être défini avant de générer son modèle Auto R2.";return}const title=val("#rTitle"),artist=val("#rArtist"),date=dateFr(val("#rDate")),tracks=getTracks(),out=[];if(type.indexOf("Album")>=0){out.push("MISE EN LIGNE – "+(artist||"ARTISTE PRINCIPAL")+" – "+(title||"TITRE DE L’ALBUM")+" – SORTIE LE "+(date||"JJ/MM/AAAA"));out.push("",field("Type de sortie","Album"),field("Date de sortie",date),field("Artiste principal",artist),field("Titre de l’album",title),field("Version de l’album",val("#rVersion")),field("Genre",val("#rGenre")),field("Label",val("#rLabel")),field("Territoire",val("#rTerritory")),field("UPC",val("#rUpc")||"à générer"),field("Pochette",val("#rCover")));tracks.forEach((t,i)=>{out.push("","PISTE "+String(i+1).padStart(2,"0"),field("Titre",t.title),field("Version",""),field("Artiste principal",""),field("Featuring",t.feats),field("Auteurs",t.writers),field("Compositeurs",""),field("Producteurs",t.producers),field("Mix / Master",t.mix),field("Genre",""),field("ISRC",t.isrc||"à générer"),field("Durée",t.duration),field("Lien audio",t.audio))})}else{const t=tracks[0]||{};out.push("MISE EN LIGNE – "+(artist||"ARTISTE PRINCIPAL")+" – "+(title||"TITRE")+" – SORTIE LE "+(date||"JJ/MM/AAAA"),"",field("Type de sortie","Single"),field("Titre",title),field("Artiste principal",artist),field("Featurings",t.feats),field("Date de sortie",date),field("Auteurs",t.writers),field("Producteurs",t.producers),field("Mix / Master",t.mix),field("Durée",t.duration),field("ISRC",t.isrc||"à générer"),field("UPC",val("#rUpc")||"à générer"),field("Territoire",val("#rTerritory")),field("Label",val("#rLabel")),field("Genre",val("#rGenre")),field("Pochette",val("#rCover")),field("Lien audio",t.audio))}$("#emailOutput").value=out.join("\n")}
+$("#makeEmail").addEventListener("click",generateMail);$("#copyEmail").addEventListener("click",()=>copyText($("#emailOutput").value,$("#copyEmail")));
+$("#saveDraft").addEventListener("click",()=>{const item={id:Date.now(),type:val("#rType"),title:val("#rTitle")||"Sans titre",artist:val("#rArtist"),date:val("#rDate"),saved:new Date().toLocaleDateString("fr-FR")};const arr=JSON.parse(localStorage.getItem("track-id-drafts")||"[]");arr.unshift(item);localStorage.setItem("track-id-drafts",JSON.stringify(arr));$("#saveStatus").textContent="Brouillon enregistré dans ce navigateur.";renderDrafts()});
+function renderDrafts(){const arr=JSON.parse(localStorage.getItem("track-id-drafts")||"[]");$("#draftCount").textContent=arr.length;$("#readyCount").textContent=arr.length?arr.length:0;const root=$("#draftTable");if(!arr.length){root.innerHTML='<div class="empty"><div class="empty-icon">✦</div><strong>Aucune sortie pour le moment</strong><span>Crée un brouillon pour préparer les informations et le mail Auto R2.</span></div>';return}root.innerHTML='<table class="table"><thead><tr><th>Release</th><th>Type</th><th>Date</th><th>État</th></tr></thead><tbody>'+arr.slice(0,8).map(x=>'<tr><td><strong>'+escapeHtml(x.title)+'</strong><br><span style="color:#8290a3">'+escapeHtml(x.artist||"Artiste à renseigner")+'</span></td><td>'+escapeHtml(x.type)+'</td><td>'+escapeHtml(x.date||"—")+'</td><td><span class="pill">Brouillon local</span></td></tr>').join("")+'</tbody></table>'}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+const single="Type de sortie : Single\nTitre :\nArtiste principal :\nFeaturings :\nDate de sortie : JJ/MM/AAAA\nAuteurs :\nProducteurs :\nMix / Master :\nDurée : M:SS\nISRC : à générer\nUPC : à générer\nTerritoire : Monde\nLabel :\nGenre :\nPochette : (lien)\nLien audio :";
+const album="Type de sortie : Album\nDate de sortie : JJ/MM/AAAA\nArtiste principal :\nTitre de l’album :\nVersion de l’album :\nGenre :\nLabel :\nTerritoire : Monde\nUPC : à générer\nPochette : (lien)\n\nPISTE 01\nTitre :\nVersion :\nArtiste principal : (vide = celui de l’album)\nFeaturing :\nAuteurs :\nCompositeurs :\nProducteurs :\nMix / Master :\nGenre : (vide = celui de l’album)\nISRC : à générer\nDurée : M:SS\nLien audio :";
+$("#singleTemplate").textContent=single;$("#albumTemplate").textContent=album;
+$$(".copy-template").forEach(b=>b.addEventListener("click",()=>copyText($("#"+b.dataset.template).textContent,b)));
+$("#copyPublic").addEventListener("click",()=>copyText(publicUrl(),$("#copyPublic")));$("#openPublic").addEventListener("click",()=>window.open(publicUrl(),"_blank","noopener"));$("#adminPreview").addEventListener("click",()=>location.href=adminUrl());
+$("#publicForm").addEventListener("submit",e=>{e.preventDefault();$("#publicStatus").textContent="Démo : aucune réponse n’a été envoyée ni enregistrée.";});
+renderDrafts();
+})();
+</script>
+</body>
+</html>
